@@ -1,0 +1,6 @@
+{
+  "name": "AI Image Upscaler",
+  "description": "Premium client-side super-resolution network using ONNX Runtime Web with an integrated coin balance, monthly/annual subscription plans, and an administration dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-cyan: #45f3ff;
+  --color-brand-purple: #b066ff;
+  --color-bg-base: #0b0c10;
+  --color-bg-surface: #1f2833;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-base);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(69, 243, 255, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 0%, rgba(176, 102, 255, 0.05) 0%, transparent 45%),
+    radial-gradient(circle at 90% 80%, rgba(58, 134, 200, 0.04) 0%, transparent 40%),
+    linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+  background-size: auto, auto, auto, 42px 42px, 42px 42px;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 12, 16, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(69, 243, 255, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(69, 243, 255, 0.4);
+}
+
+/* Glow effects */
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(69, 243, 255, 0.2);
+}
+.glow-purple {
+  box-shadow: 0 0 20px rgba(176, 102, 255, 0.2);
+}
+
+@keyframes sweep {
+  0% { left: -20%; }
+  55% { left: 100%; }
+  100% { left: 100%; }
+}
+
+.animate-sweep {
+  animation: sweep 3.2s ease-in-out infinite;
+}
